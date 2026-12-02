@@ -1,5 +1,5 @@
 # Una sola imagen para los tres procesos (worker, api, bot); compose elige el comando.
-FROM python:3.12-slim
+FROM python:3.15-slim
 
 # uv copiado desde su imagen oficial (versión fija para builds reproducibles)
 COPY --from=ghcr.io/astral-sh/uv:0.13.9 /uv /usr/local/bin/uv
